@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎙️ Voice-Controlled Agenda Workspace
 
-## Getting Started
+A real-time, hands-free task management dashboard using Next.js and Google Gemini 2.5 Flash.
 
-First, run the development server:
+##  Demonstration
+[ Watch the Live Video Demo Here](https://drive.google.com/file/d/1TxDbqxq7AbF6R9oDBrKmh6VI8fAFpr9Y/view?usp=sharing)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+##  Key Features
+* **Interruption Handling:** Real-time audio cancellation for natural conversational flow.
+* **Batch Processing:** Handles multi-task requests in a single, efficient command.
+* **Safety Gates:** Requires vocal confirmation for all destructive (deletion) actions.
+* **Resilient Failure Handling:** Gracefully manages network errors and out-of-bounds requests with conversational recovery.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+##  Tech Stack
+* **Framework:** Next.js (App Router)
+* **AI Core:** Google Gemini 2.5 Flash (via `@google/genai`)
+* **Voice:** Native Web Speech API (STT & TTS)
+* **Styling:** Tailwind CSS
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Quick Setup
+1. **Clone the repo:** `git clone https://github.com/Chakshumodgil/Ai-voice-Task_Manager.git`
+2. **Install:** `npm install`
+3. **Configure:** Create a `.env.local` file and add:
+   `GEMINI_API_KEY=your_actual_key_here`
+4. **Run:** `npm run dev`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Note: This app is optimized for the Gemini API Free Tier (15 RPM / 20 requests/day per testing environment). Errors are handled conversationally to prevent interface crashes.*
